@@ -7,6 +7,7 @@ What each free tier actually lets you do, as of 2026-10-04. Limits change often;
 | LanguageTool | Basic grammar/spelling/style only; shorter text fields; limited AI paraphrases/day | Advanced style rules, picky mode, larger texts, unlimited paraphrasing |
 | QuillBot | Paraphrase 125 words, 2 modes; basic grammar fixes | Unlimited paraphrase, all modes, advanced grammar recommendations, tone insights |
 | ProWritingAid | 500 words per check (web + extension); daily report/rephrase quotas | Unlimited words and reports, all integrations, plagiarism credits |
+| Revise AI | 2,000 words/month; 500 words per request; basic rules only (cannot modify them) | Higher monthly word limits, custom rules and prompts, more models |
 | Ginger | Basic grammar/spell check | Unlimited checks, sentence rephrasing, translation features |
 | Sapling | Basic suggestions for individuals | Team snippets, style guides, analytics, CRM integrations |
 | Linguix | Basic grammar/spelling/style checks | Paraphrasing quotas, team style guides, productivity analytics |
