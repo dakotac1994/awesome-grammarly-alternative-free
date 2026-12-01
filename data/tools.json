@@ -60,6 +60,27 @@
     ]
   },
   {
+    "name": "Revise AI",
+    "org": "Revise",
+    "category": "grammar-checkers",
+    "description": "AI writing editor that suggests grammar, clarity, and style improvements as tracked changes you accept or reject, so the draft keeps the writer's voice.",
+    "best_for": "Voice-preserving line editing",
+    "url": "https://www.revise.net/",
+    "license": "Freemium (free tier)",
+    "open_source": false,
+    "verified": true,
+    "last_verified": "2026-12-01",
+    "languages": "40+ languages",
+    "data_processing": "Vendor cloud",
+    "features": [
+      "Free plan: 2,000 words/month, no credit card; 500 words per request (official pricing page, 1 Dec 2026)",
+      "Every suggestion is a tracked change you accept or reject",
+      "Web editor; Chrome extension is Gmail-only",
+      "40+ languages with automatic detection",
+      "Paid plans add custom rules, higher word limits, and more models"
+    ]
+  },
+  {
     "name": "Ginger",
     "org": "Ginger Software",
     "category": "grammar-checkers",
